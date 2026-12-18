@@ -1,1 +1,1 @@
-Barcodes for simply-cpp: PDF417 read from pictures, poor scans too (zxing-cpp, OpenCV); more formats to come
+Barcodes for simply-cpp read from pictures: QR, Data Matrix, Aztec, PDF417 (poor scans too) and linear codes (zxing-cpp, OpenCV)
